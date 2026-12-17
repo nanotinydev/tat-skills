@@ -8,7 +8,7 @@
 | `setup` | `string` | No | Shell command run before tests; JSON stdout merged into env |
 | `timeout` | `number` | No | Default request timeout (ms) for all tests |
 | `suites` | `Suite[]` | **Yes** | Array of test suites |
-| `$schema` | `string` | No | JSON Schema URL (JSON format only): `https://unpkg.com/tiny-api-test/schema.json` |
+| `$schema` | `string` | No | JSON Schema URL (JSON format only): `https://unpkg.com/@nanotiny/tiny-api-test@1.0.5/schema.json` |
 
 ## Suite Fields
 

@@ -56,7 +56,7 @@ suites:
 
 ```json
 {
-  "$schema": "https://unpkg.com/tiny-api-test/schema.json",
+  "$schema": "https://unpkg.com/@nanotiny/tiny-api-test@1.0.5/schema.json",
   "env": { "baseUrl": "https://api.example.com" },
   "suites": [
     {
